@@ -3,12 +3,12 @@
 **An unofficial English guide to the Behringer NEUTRON paraphonic semi-modular synthesiser**
 
 [![Licence: CC BY-NC-SA 4.0](https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-![Version](https://img.shields.io/badge/version-1.1-blue.svg)
+![Version](https://img.shields.io/badge/version-1.2-blue.svg)
 ![Language](https://img.shields.io/badge/language-English%20(UK)-green.svg)
 
 The Neutron looks like a simple synthesiser: two oscillators, a filter, two envelopes, an LFO and a couple of effects. In fact it hides dozens of functions reached through button combinations, and a 56-point patchbay in which almost everything is already connected. The Quick Start Guide describes each control in a single line; these notes explain **what each control does, why it sounds the way it does and how to use it**, with diagrams, graphs, hands-on experiments and 14 illustrated example patches.
 
-📄 **[Download the PDF](notes-neutron-12-2026_rev-1.1.pdf)** (A4, 71 pages, printable, with bookmarks and a clickable table of contents)
+📄 **[Download the PDF](notes-neutron-12-2026_rev-1.2.pdf)** (A4, 71 pages, printable, with bookmarks and a clickable table of contents)
 
 ---
 
@@ -65,6 +65,7 @@ This is the English edition of *Appunti Behringer NEUTRON*, originally written i
 
 ## Versions
 
+- **1.2** – December 2026 – OSC SYNC: the Neutron's actual behaviour (reversing sync), measured on an oscilloscope, added alongside classic hard sync; ENV 2 instead of EG 2 in the routing diagram; clearer dashed curves in the filter and sample & hold graphs; sample & hold figure note completed. Thanks to [markdwhite](https://github.com/markdwhite) for the feedback.
 - **1.1** – December 2026 – first English edition, translated from the Italian version 1.1.
 
 ---
